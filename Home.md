@@ -15,3 +15,6 @@ To run app (Windows):
 10. Places from vk checkins appeared.
 11. Press on one of 3 top categories.
 12. Similar places will appear for this one.
+
+Places are collected by radius <3 km from your current location.
+
