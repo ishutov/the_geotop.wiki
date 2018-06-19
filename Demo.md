@@ -5,3 +5,17 @@
 ![](https://pp.userapi.com/c849124/v849124762/c742/RMiHhxAj6n0.jpg)
 
 </details>
+
+<details><summary>Results after click on "Museum" Top Categoriy and choosing one point</summary>
+
+![](https://pp.userapi.com/c824604/v824604762/13b9e2/DpJ-tMGYHv4.jpg)
+
+</details>
+
+<details><summary>Results after click on "Cafe" Top Categoriy</summary>
+
+![](https://pp.userapi.com/c824604/v824604762/13b9f5/GLOEoJ47WT8.jpg)
+
+</details>
+
+
