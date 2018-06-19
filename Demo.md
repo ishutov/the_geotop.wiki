@@ -18,4 +18,5 @@
 
 </details>
 
+You can open images in new tab to see it in full resolution
 
