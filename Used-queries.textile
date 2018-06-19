@@ -1,3 +1,4 @@
+Query for showing places of selected category from top chart
 <pre><code>Prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix ogc: <http://www.opengis.net/ont/geosparql#>
 Prefix geom: <http://geovocab.org/geometry#>
@@ -25,6 +26,8 @@ From <http://linkedgeodata.org> {
 	Filter(bif:st_intersects (?g, bif:st_point (%(lon), %(lat)), %(radius))) .
 }</code></pre>
 
+
+Query for showing places to visit next nearby selected one 
 <pre><code>Prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix ogc: <http://www.opengis.net/ont/geosparql#>
 Prefix geom: <http://geovocab.org/geometry#>
