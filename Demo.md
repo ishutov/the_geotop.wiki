@@ -1,4 +1,4 @@
-<details><summary>Results with places from VK</summary>
+<details><summary>Results with places from VK:</summary>
 
 ![](https://pp.userapi.com/c834402/v834402762/168ceb/_uCrWgFNmQg.jpg)
 ![](https://pp.userapi.com/c834402/v834402762/168cf5/CzSiJsR-Qm8.jpg)
@@ -6,13 +6,13 @@
 
 </details>
 
-<details><summary>Results after click on "Museum" Top Categoriy and choosing one point</summary>
+<details><summary>Results after click on "Museum" Top Categoriy and choosing one point:</summary>
 
 ![](https://pp.userapi.com/c824604/v824604762/13b9e2/DpJ-tMGYHv4.jpg)
 
 </details>
 
-<details><summary>Results after click on "Cafe" Top Categoriy</summary>
+<details><summary>Results after click on "Cafe" Top Categoriy:</summary>
 
 ![](https://pp.userapi.com/c824604/v824604762/13b9f5/GLOEoJ47WT8.jpg)
 
