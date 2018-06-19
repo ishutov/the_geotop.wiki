@@ -1,5 +1,4 @@
-`{
-Prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+<pre><code>Prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix ogc: <http://www.opengis.net/ont/geosparql#>
 Prefix geom: <http://geovocab.org/geometry#>
 Prefix coord: <http://www.w3.org/2003/01/geo/wgs84_pos#>
@@ -24,18 +23,15 @@ From <http://linkedgeodata.org> {
 		  ogc:asWKT ?g
 		] .
 	Filter(bif:st_intersects (?g, bif:st_point (%(lon), %(lat)), %(radius))) .
-}
+}</code></pre>
 
-
-
-Prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+<pre><code>Prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 Prefix ogc: <http://www.opengis.net/ont/geosparql#>
 Prefix geom: <http://geovocab.org/geometry#>
 Prefix coord: <http://www.w3.org/2003/01/geo/wgs84_pos#>
 Prefix lgdo: <http://linkedgeodata.org/ontology/>
 Prefix lgdm: <http://linkedgeodata.org/meta/>
 Prefix lgda: <http://linkedgeodata.org/ontology/addr%3A>
-
 
 Select ?street2 ?hsn2 ?l2 ?lat2 ?lon2 ?geo2
 From <http://linkedgeodata.org> {
@@ -69,5 +65,4 @@ From <http://linkedgeodata.org> {
 	bif:st_intersects (?geo1, ?geo2, 1)
   ) .
 }
-LIMIT 25
-`
+LIMIT 25</code></pre>
