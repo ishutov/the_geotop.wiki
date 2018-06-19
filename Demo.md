@@ -18,5 +18,12 @@
 
 </details>
 
+<details><summary>Results after click on "Go Next!" button:</summary>
+
+![](https://pp.userapi.com/c846021/v846021146/7fd07/euR3jYxYl1k.jpg)
+
+</details>
+
+
 You can open images in new tab to see them in full resolution
 
