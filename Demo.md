@@ -27,3 +27,6 @@
 
 You can open images in new tab to see them in full resolution
 
+Click on image to watch screencast:
+
+[![](http://img.youtube.com/vi/ZEzgh3S_kM8/0.jpg)](http://www.youtube.com/watch?v=ZEzgh3S_kM8)
